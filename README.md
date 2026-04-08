@@ -1,5 +1,7 @@
 # ⚡ WireVault — The Webhook Ledger
 
+![WireVault Dashboard](dashboard.png)
+
 > *"Every packet of data deserves a delivery guarantee."*
 
 **WireVault** is a zero-loss webhook delivery engine built for developers who refuse to let events disappear into the void. Inspired by the philosophy of [Redis](https://redis.io) — minimal, fast, indestructible — WireVault gives you a persistent, observable, and replayable layer in front of your webhook endpoints.
